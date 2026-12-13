@@ -1,5 +1,8 @@
 # FlowMindAI - Enterprise Workplace Automation Platform
 
+> **Note:** This project is a **demo version** of an AI workplace automation product I worked on at Crocusoft MMC. The production version was designed and built by me as part of my work at a company. Due to copyright and confidentiality, the real code and data are not published; this repository is a simplified public demo that contains no proprietary company code.
+
+
 ## Overview
 
 FlowMindAI is a comprehensive enterprise workplace automation platform designed to streamline internal processes through AI-powered Q&A, helpdesk ticket management, and workflow automation. The system serves as an intelligent assistant for HR, IT, and general employee queries while providing administrative tools for managing documents, users, and approval workflows.
