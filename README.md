@@ -77,7 +77,7 @@ FlowMindAI is a comprehensive enterprise workplace automation platform designed 
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/tebriz993/FlowMindAI.git
+git clone https://github.com/latifovtebriz/FlowMindAI.git
 cd FlowMindAI
 ```
 
@@ -203,13 +203,13 @@ FlowMindAI/
 
 ## License
 
-This project is proprietary software developed by Crocusoft MMC.
+This repository is a public demo version. The production product was developed at Crocusoft MMC and its code is not included here.
 
 ## Support
 
 For support and questions:
-- Email: tabrizl@crocusoft.com
-- Company: Crocusoft MMC
+- Author: Tabriz Latifov
+- Email: latifovtebriz@gmail.com
 
 ---
 
